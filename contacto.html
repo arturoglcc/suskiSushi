@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Suki Sushi</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Configuración de colores -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'grafito': '#353C3F',
+                        'dorado': '#E8B647', 
+                        'crema': '#FAF6EE',
+                        'crema-oscuro': '#F0E9DC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-crema text-grafito">
+    <!-- Navigation -->
+    <nav class="nav-light text-grafito shadow-sm fixed w-full z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <img src="assets/images/logo.png" alt="Suki Sushi Logo" class="h-10 w-10">
+                    <span class="text-2xl font-playfair font-bold text-grafito">Suki Sushi</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="hover:text-dorado transition duration-300">Inicio</a>
+                    <a href="menu.html" class="hover:text-dorado transition duration-300">Menú</a>
+                    <a href="contacto.html" class="hover:text-dorado transition duration-300 font-medium border-b-2 border-dorado">Contacto</a>
+                </div>
+            </div>
+            </nav>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuButton" class="md:hidden text-2xl text-grafito">
+                    ☰
+                </button>
+            </div>
+            
+                        <!-- Mobile Menu -->
+                        <div id="mobileMenu" class="mobile-menu md:hidden mt-4 hidden bg-crema rounded-lg shadow-xl">
+                            <div class="flex flex-col space-y-0 pb-4 border-t border-gray-200 pt-4">
+                                <a href="index.html" class="hover:bg-dorado hover:text-grafito transition duration-300 py-4 px-6 font-medium border-b border-gray-100 flex items-center">
+                                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                                    </svg>
+                                    Inicio
+                                </a>
+                                <a href="menu.html" class="hover:bg-dorado hover:text-grafito transition duration-300 py-4 px-6 font-medium border-b border-gray-100 flex items-center">
+                                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                                    </svg>
+                                    Menú
+                                </a>
+                                <a href="contacto.html" class="hover:bg-dorado hover:text-grafito transition duration-300 py-4 px-6 font-medium flex items-center">
+                                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                    </svg>
+                                    Contacto
+                                </a>
+                            </div>
+                        </div>
+
+    <!-- Hero Section Contacto -->
+    <section class="pt-32 pb-20 bg-grafito text-crema">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-playfair font-bold mb-6">Contáctanos</h1>
+            <p class="text-xl text-gray-300">Estamos aquí para atenderte. Reserva tu mesa o envíanos un mensaje</p>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                                <!-- Información de Contacto -->
+                                <div class="fade-in-up">
+                                    <h2 class="text-3xl font-playfair font-bold text-grafito mb-8">Visítanos</h2>
+                                    
+                                    <div class="space-y-6">
+                                        <!-- Dirección -->
+                                        <div class="flex items-start space-x-4">
+                                            <div class="bg-dorado rounded-full p-3 mt-1">
+                                                <svg class="w-6 h-6 text-grafito" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h3 class="text-lg font-semibold text-grafito mb-1">Dirección</h3>
+                                                <p class="text-gray-600">Juan Zuazua, Centro, 64000 Monterrey, N.L.</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Teléfono -->
+                                        <div class="flex items-start space-x-4">
+                                            <div class="bg-dorado rounded-full p-3 mt-1">
+                                                <svg class="w-6 h-6 text-grafito" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h3 class="text-lg font-semibold text-grafito mb-1">Teléfono</h3>
+                                                <p class="text-gray-600">+52 81 9999 9999</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Email -->
+                                        <div class="flex items-start space-x-4">
+                                            <div class="bg-dorado rounded-full p-3 mt-1">
+                                                <svg class="w-6 h-6 text-grafito" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h3 class="text-lg font-semibold text-grafito mb-1">Email</h3>
+                                                <p class="text-gray-600">hola@sukisushi.com</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Horario -->
+                                        <div class="flex items-start space-x-4">
+                                            <div class="bg-dorado rounded-full p-3 mt-1">
+                                                <svg class="w-6 h-6 text-grafito" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h3 class="text-lg font-semibold text-grafito mb-1">Horario</h3>
+                                                <div class="text-gray-600 space-y-1">
+                                                    <p>Lunes - Viernes: 11:00 AM - 10:00 PM</p>
+                                                    <p>Sábados: 12:00 PM - 11:00 PM</p>
+                                                    <p>Domingos: 12:00 PM - 9:00 PM</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Mapa de Google Maps -->
+                                    <div class="mt-8 rounded-lg overflow-hidden shadow-lg">
+                                        <iframe 
+                                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.225260012283!2d-100.316232924685!3d25.67227707740114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662ebe3a0a1d0d5%3A0x5e1c8d33e8d6b0b8!2sJuan%20Zuazua%2C%20Centro%2C%2064000%20Monterrey%2C%20N.L.!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx" 
+                                            width="100%" 
+                                            height="300" 
+                                            style="border:0;" 
+                                            allowfullscreen="" 
+                                            loading="lazy" 
+                                            referrerpolicy="no-referrer-when-downgrade"
+                                            class="w-full h-64 lg:h-80"
+                                        >
+                                        </iframe>
+                                    </div>
+                                </div>
+                
+                <!-- Formulario de Contacto -->
+                <div class="fade-in-up animation-delay-200">
+                    <h2 class="text-3xl font-playfair font-bold text-grafito mb-8">Envíanos un Mensaje</h2>
+                    
+                    <form id="contactForm" class="space-y-6">
+                        <!-- Nombre -->
+                        <div>
+                            <label for="nombre" class="block text-sm font-medium text-grafito mb-2">
+                                Nombre Completo *
+                            </label>
+                            <input 
+                                type="text" 
+                                id="nombre" 
+                                name="nombre"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-dorado focus:border-dorado transition duration-200"
+                                placeholder="Tu nombre completo"
+                            >
+                            <div id="error-nombre" class="text-red-500 text-sm mt-1 hidden">Por favor ingresa tu nombre</div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-grafito mb-2">
+                                Correo Electrónico *
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-dorado focus:border-dorado transition duration-200"
+                                placeholder="tu@email.com"
+                            >
+                            <div id="error-email" class="text-red-500 text-sm mt-1 hidden">Por favor ingresa un email válido</div>
+                        </div>
+                        
+                        <!-- Teléfono -->
+                        <div>
+                            <label for="telefono" class="block text-sm font-medium text-grafito mb-2">
+                                Número de Teléfono *
+                            </label>
+                            <input 
+                                type="tel" 
+                                id="telefono" 
+                                name="telefono"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-dorado focus:border-dorado transition duration-200"
+                                placeholder="+52 81 9999 9999"
+                            >
+                            <div id="error-telefono" class="text-red-500 text-sm mt-1 hidden">Por favor ingresa tu número de teléfono</div>
+                        </div>
+                        
+                        <!-- Mensaje -->
+                        <div>
+                            <label for="mensaje" class="block text-sm font-medium text-grafito mb-2">
+                                Mensaje *
+                            </label>
+                            <textarea 
+                                id="mensaje" 
+                                name="mensaje"
+                                rows="5"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-dorado focus:border-dorado transition duration-200 resize-none"
+                                placeholder="¿En qué podemos ayudarte?"
+                            ></textarea>
+                            <div id="error-mensaje" class="text-red-500 text-sm mt-1 hidden">Por favor ingresa tu mensaje</div>
+                        </div>
+                        
+                        <!-- Botón de Envío -->
+                        <button 
+                            type="submit"
+                            class="w-full bg-dorado text-grafito font-bold py-4 px-6 rounded-lg hover:bg-yellow-600 transition duration-300 transform hover:scale-105"
+                        >
+                            Enviar Mensaje
+                        </button>
+                        
+                        <!-- Mensaje de éxito -->
+                        <div id="success-message" class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded hidden">
+                            ¡Mensaje enviado correctamente! Te contactaremos pronto.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Sección Newsletter -->
+        <section class="py-16 bg-grafito text-crema">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4">
+                        Únete a Nuestro Club Suki
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-8">
+                        Recibe promociones exclusivas, nuevos platillos y eventos especiales directamente en tu email
+                    </p>
+                    
+                    <form id="newsletterForm" class="max-w-2xl mx-auto">
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <input 
+                                type="email" 
+                                id="newsletterEmail"
+                                name="newsletterEmail"
+                                required
+                                placeholder="Tu correo electrónico"
+                                class="flex-1 px-6 py-4 rounded-full text-grafito focus:ring-2 focus:ring-dorado focus:border-dorado transition duration-200"
+                            >
+                            <button 
+                                type="submit"
+                                class="bg-dorado text-grafito font-bold py-4 px-8 rounded-full hover:bg-yellow-600 transition duration-300 transform hover:scale-105 whitespace-nowrap"
+                            >
+                                Suscribirme
+                            </button>
+                        </div>
+                        <div id="newsletter-error" class="text-red-400 text-sm mt-2 hidden text-left ml-4">
+                            Por favor ingresa un email válido
+                        </div>
+                        <div id="newsletter-success" class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mt-4 hidden">
+                            ¡Gracias por suscribirte! Te hemos enviado un email de confirmación.
+                        </div>
+                    </form>
+                    
+                    <p class="text-sm text-gray-400 mt-6">
+                        Al suscribirte aceptas recibir comunicaciones promocionales. Puedes darte de baja en cualquier momento.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="bg-grafito text-crema py-12">
+        <div class="Monterrey mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="assets/images/logo.png" alt="Suki Sushi Logo" class="h-10 w-10">
+                        <h3 class="text-2xl font-playfair font-bold text-dorado">Suki Sushi</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Auténtica cocina japonesa con los ingredientes más frescos.
+                    </p>
+                    <div class="text-gray-300">
+                        <p>📍 Calle 123 #45-67, Monterrey, México</p>
+                        <p>📞 +52 81 9999 9999</p>
+                        <p>✉️ hola@sukisushi.com</p>
+                    </div>
+                </div>
+                
+                <!-- Horario -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-dorado">Horario</h4>
+                    <div class="text-gray-300 space-y-2">
+                        <p>Lunes - Viernes: 11:00 AM - 10:00 PM</p>
+                        <p>Sábados: 12:00 PM - 11:00 PM</p>
+                        <p>Domingos: 12:00 PM - 9:00 PM</p>
+                    </div>
+                </div>
+                
+                <!-- Enlaces -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-dorado">Enlaces Rápidos</h4>
+                    <div class="flex flex-col space-y-2">
+                        <a href="index.html" class="text-gray-300 hover:text-dorado transition duration-300">Inicio</a>
+                        <a href="menu.html" class="text-gray-300 hover:text-dorado transition duration-300">Menú</a>
+                        <a href="contacto.html" class="text-gray-300 hover:text-dorado transition duration-300">Contacto</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Suki Sushi. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/contacto.js"></script>
+    <script src="js/newsletter.js"></script>
+</body>
+</html>

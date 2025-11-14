@@ -1,0 +1,430 @@
+/* Paleta de colores personalizada */
+:root {
+    --grafito: #353C3F;
+    --dorado: #E8B647;
+    --crema: #FAF6EE;
+    --crema-oscuro: #F0E9DC;
+}
+
+/* Fuentes personalizadas */
+.font-playfair {
+    font-family: 'Playfair Display', serif;
+}
+
+.font-inter {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Estilos base */
+body {
+    background-color: var(--crema);
+    color: var(--grafito);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navigation clara y elegante */
+.nav-light {
+    background-color: var(--crema);
+    border-bottom: 1px solid rgba(53, 60, 63, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* Botones personalizados */
+.btn-custom {
+    background-color: var(--dorado);
+    color: var(--grafito);
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-custom:hover {
+    background-color: #d4a53f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(232, 182, 71, 0.3);
+}
+
+/* Hero section más suave */
+.hero-section-light {
+    background: linear-gradient(135deg, var(--crema), var(--crema-oscuro));
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Estilos para el carrusel */
+.hero-carousel {
+    height: 100vh;
+    margin-top: 0;
+    position: relative;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+    z-index: 1;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Overlay para mejor contraste del texto */
+.hero-carousel .absolute.inset-0.bg-black {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.6));
+    z-index: 3;
+}
+
+/* Contenido del texto sobre el carrusel */
+.hero-carousel .absolute.inset-0.flex {
+    z-index: 4;
+}
+
+/* Efectos hover para controles del carrusel */
+.carousel-prev, .carousel-next {
+    z-index: 5;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.carousel-prev:hover, .carousel-next:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-indicator {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    padding: 0;
+}
+
+.carousel-indicator.active {
+    background-color: rgba(255, 255, 255, 1);
+    transform: scale(1.2);
+}
+
+/* Estilos para el menú */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Efecto hover mejorado para las tarjetas */
+.card-hover {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(53, 60, 63, 0.1);
+}
+
+/* ========== ESTILOS DEL MODAL CORREGIDOS ========== */
+#modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: none; /* Cambié hidden por display: none */
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+}
+
+#modal:not(.hidden) {
+    display: flex; /* Mostrar cuando no tenga la clase hidden */
+}
+
+.modal-content {
+    background-color: var(--crema);
+    border-radius: 1rem;
+    max-width: 900px;
+    width: 100%;
+    max-height: 90vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+    .modal-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.modal-image-container {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+    .modal-image-container {
+        height: 100%;
+        min-height: 500px;
+    }
+}
+
+#modalImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.modal-info {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#closeModal {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--crema);
+    border: none;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 1001;
+    transition: all 0.3s ease;
+}
+
+#closeModal:hover {
+    background: var(--dorado);
+    transform: scale(1.1);
+}
+
+/* Utilidades de color */
+.text-grafito { color: var(--grafito); }
+.text-dorado { color: var(--dorado); }
+.text-crema { color: var(--crema); }
+
+.bg-grafito { background-color: var(--grafito); }
+.bg-dorado { background-color: var(--dorado); }
+.bg-crema { background-color: var(--crema); }
+
+/* Mobile menu styles */
+.mobile-menu {
+    transition: all 0.3s ease;
+}
+
+.mobile-menu.hidden {
+    display: none;
+}
+
+/* Mejoras de accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .carousel-slide,
+    .btn-custom,
+    .card-hover,
+    #closeModal {
+        transition: none;
+    }
+}
+
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus styles para accesibilidad */
+button:focus,
+a:focus {
+    outline: 2px solid var(--dorado);
+    outline-offset: 2px;
+}
+
+/* Prevenir desbordamiento horizontal */
+body {
+    overflow-x: hidden;
+}
+
+/* Estilos específicos para rollos calientes */
+.rollo-caliente-item {
+    border: 1px solid rgba(232, 182, 71, 0.2);
+}
+
+.rollo-caliente-item:hover {
+    border-color: var(--dorado);
+    box-shadow: 0 20px 40px rgba(232, 182, 71, 0.1);
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Estilos específicos para rollos si deseas */
+.rollo-item {
+    transition: all 0.3s ease;
+}
+
+.rollo-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(53, 60, 63, 0.15);
+}
+
+/* Estilos para el formulario de contacto */
+#contactForm input:focus,
+#contactForm textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(232, 182, 71, 0.1);
+}
+
+.border-red-500 {
+    border-color: #ef4444 !important;
+}
+
+/* Animaciones para el formulario */
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.animation-delay-200 {
+    animation-delay: 200ms;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos para la sección newsletter */
+#newsletterForm input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(232, 182, 71, 0.2);
+}
+
+/* Animación suave para los mensajes */
+#newsletter-success, #newsletter-error {
+    transition: all 0.3s ease;
+}
+
+/* Estilos para el mapa */
+iframe {
+    border-radius: 0.5rem;
+}
+
+/* Mejorar la apariencia del mapa en móviles */
+@media (max-width: 768px) {
+    .map-container iframe {
+        height: 250px;
+    }
+}
+
+/* Estilos para los botones CTA en móvil */
+@media (max-width: 768px) {
+    .cta-buttons-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+        align-items: center;
+    }
+    
+    .cta-buttons-mobile a {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+        justify-content: center;
+    }
+    
+    /* Asegurar que "Reservar Mesa" esté arriba y "Llamar Ahora" abajo */
+    .cta-buttons-mobile .btn-reservar {
+        order: 1;
+    }
+    
+    .cta-buttons-mobile .btn-llamar {
+        order: 2;
+    }
+}
+
+/* Mejoras para el menú móvil */
+.mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--crema);
+    border-radius: 0 0 1rem 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mejorar la apariencia de los enlaces del menú móvil */
+#mobileMenu a {
+    transition: all 0.3s ease;
+    margin: 0 1rem;
+    border-radius: 0.5rem;
+}
+
+#mobileMenu a:hover {
+    transform: translateX(5px);
+}
+
+/* Asegurar que el menú esté por encima de otros elementos */
+nav {
+    position: relative;
+    z-index: 1001;
+}
+
+/* Prevenir scroll cuando el menú está abierto */
+body.menu-open {
+    overflow: hidden;
+}
